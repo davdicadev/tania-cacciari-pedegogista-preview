@@ -1,0 +1,1803 @@
+@font-face {
+  font-family: "amaranth";
+  src: url("../fonts/amaranth-bold-webfont.eot");
+  src: url("../fonts/amaranth-bold-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/amaranth-bold-webfont.woff2") format("woff2"),
+    url("../fonts/amaranth-bold-webfont.woff") format("woff"),
+    url("../fonts/amaranth-bold-webfont.ttf") format("truetype"),
+    url("../fonts/amaranth-bold-webfont.svg") format("svg");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "amaranth";
+  src: url("../fonts/amaranth-bolditalic-webfont.eot");
+  src: url("../fonts/amaranth-bolditalic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/amaranth-bolditalic-webfont.woff2") format("woff2"),
+    url("../fonts/amaranth-bolditalic-webfont.woff") format("woff"),
+    url("../fonts/amaranth-bolditalic-webfont.ttf") format("truetype"),
+    url("../fonts/amaranth-bolditalic-webfont.svg")
+      format("svg");
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "amaranth";
+  src: url("../fonts/amaranth-italic-webfont.eot");
+  src: url("../fonts/amaranth-italic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/amaranth-italic-webfont.woff2") format("woff2"),
+    url("../fonts/amaranth-italic-webfont.woff") format("woff"),
+    url("../fonts/amaranth-italic-webfont.ttf") format("truetype"),
+    url("../fonts/amaranth-italic-webfont.svg") format("svg");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "amaranth";
+  src: url("../fonts/amaranth-regular-webfont.eot");
+  src: url("../fonts/amaranth-regular-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/amaranth-regular-webfont.woff2") format("woff2"),
+    url("../fonts/amaranth-regular-webfont.woff") format("woff"),
+    url("../fonts/amaranth-regular-webfont.ttf") format("truetype"),
+    url("../fonts/amaranth-regular-webfont.svg") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-black-webfont.eot");
+  src: url("../fonts/titilliumweb-black-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-black-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-black-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-black-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-black-webfont.svg")
+      format("svg");
+  font-weight: normal;
+  font-style: 800;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-bold-webfont.eot");
+  src: url("../fonts/titilliumweb-bold-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-bold-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-bold-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-bold-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-bold-webfont.svg")
+      format("svg");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-bolditalic-webfont.eot");
+  src: url("../fonts/titilliumweb-bolditalic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-bolditalic-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-bolditalic-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-bolditalic-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-bolditalic-webfont.svg")
+      format("svg");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-semibold-webfont.eot");
+  src: url("../fonts/titilliumweb-semibold-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-semibold-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-semibold-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-semibold-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-semibold-webfont.svg")
+      format("svg");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-semibolditalic-webfont.eot");
+  src: url("../fonts/titilliumweb-semibolditalic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-semibolditalic-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-semibolditalic-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-semibolditalic-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-semibolditalic-webfont.svg")
+      format("svg");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-regular-webfont.eot");
+  src: url("../fonts/titilliumweb-regular-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-regular-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-regular-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-regular-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-regular-webfont.svg")
+      format("svg");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-italic-webfont.eot");
+  src: url("../fonts/titilliumweb-italic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-italic-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-italic-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-italic-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-italic-webfont.svg")
+      format("svg");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-light-webfont.eot");
+  src: url("../fonts/titilliumweb-light-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-light-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-light-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-light-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-light-webfont.svg")
+      format("svg");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-lightitalic-webfont.eot");
+  src: url("../fonts/titilliumweb-lightitalic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-lightitalic-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-lightitalic-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-lightitalic-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-lightitalic-webfont.svg")
+      format("svg");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-extralight-webfont.eot");
+  src: url("../fonts/titilliumweb-extralight-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-extralight-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-extralight-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-extralight-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-extralight-webfont.svg")
+      format("svg");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "titillium";
+  src: url("../fonts/titilliumweb-extralightitalic-webfont.eot");
+  src: url("../fonts/titilliumweb-extralightitalic-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/titilliumweb-extralightitalic-webfont.woff2") format("woff2"),
+    url("../fonts/titilliumweb-extralightitalic-webfont.woff") format("woff"),
+    url("../fonts/titilliumweb-extralightitalic-webfont.ttf") format("truetype"),
+    url("../fonts/titilliumweb-extralightitalic-webfont.svg")
+      format("svg");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "sacramento";
+  src: url("../fonts/sacramento-regular-webfont.eot");
+  src: url("../fonts/sacramento-regular-webfont.eot")
+      format("embedded-opentype"),
+    url("../fonts/sacramento-regular-webfont.woff2") format("woff2"),
+    url("../fonts/sacramento-regular-webfont.woff") format("woff"),
+    url("../fonts/sacramento-regular-webfont.ttf") format("truetype"),
+    url("../fonts/sacramento-regular-webfont.svg")
+      format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "titillium";
+  color: #65908f;
+}
+
+.post,
+.page {
+  margin: 0;
+}
+
+a {
+  cursor: pointer;
+}
+
+.notFound--main{
+  padding: 16px;
+  text-align: center;
+}
+
+.tania-topHeader__mainContainer {
+  height: 32px;
+  background-color: #f6f6f6;
+  padding: 0 16px;
+}
+
+.tania-topHeader__innerContainer {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.tania__headerBottom--container {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.87);
+  height: 108px;
+  padding: 0 16px;
+}
+
+.tania-topHeader__innerContainer a,
+.tania-topHeader__innerContainer a:hover,
+.tania-topHeader__innerContainer a:focus,
+.tania-topHeader__innerContainer a:active,
+.tania-topHeader__innerContainer a:visited {
+  color: #65908f;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.tania-headerTelephone {
+  display: inline-block;
+  margin-top: 6px;
+  margin-right: 32px;
+}
+
+.tania-headerEmail {
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.tania-headerTelephone svg,
+.tania-headerEmail svg {
+  color: #f9b45c;
+  margin-right: 4px;
+}
+
+.tania-headerFB svg {
+  color: #f9b45c;
+  float: right;
+  margin-top: 7px;
+  font-size: 16px;
+}
+
+.tania-headerIG svg {
+  color: #f9b45c;
+  float: right;
+  margin-top: 7px;
+  font-size: 16px;
+  margin-left: 16px;
+}
+
+.tania__header--logo {
+  width: 280px;
+  max-width: 100%;
+  float: left;
+  margin-top: 26px;
+}
+
+#site-navigation {
+  float: right;
+  width: auto;
+  margin-top: 38px;
+}
+
+#primary-menu a,
+#primary-menu a:hover,
+#primary-menu a:visited,
+#primary-menu a:focus,
+#primary-menu a:active {
+  color: #65908f;
+  font-weight: 600;
+  margin-right: 32px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+li#menu-item-46 a,
+li#menu-item-46 a:hover,
+li#menu-item-46 a:visited,
+li#menu-item-46 a:focus,
+li#menu-item-46 a:active {
+  margin-right: 0;
+  color: #fff;
+  background-color: #f9b45c;
+  height: 48px;
+  padding: 10px 32px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  position: relative;
+  top: -11px;
+}
+
+#masthead {
+  height: 496px;
+  background-image: url("../img/illustrazione-bambini.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.tania__header--box {
+  width: 768px;
+  max-width: 100%;
+  background-color: rgba(249, 180, 92, 0.8);
+  color: #fff;
+  padding: 40px 48px;
+  -webkit-border-top-right-radius: 8px;
+  -webkit-border-bottom-right-radius: 8px;
+  -moz-border-radius-topright: 8px;
+  -moz-border-radius-bottomright: 8px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  background-image: url("../img/gomitolo-bg@2x.png");
+  background-repeat: no-repeat;
+  background-size: 288px;
+  background-position: -62px 110px;
+  position: relative;
+  bottom: -213px;
+}
+
+.tania__header--box h2 {
+  font-family: "Amaranth";
+  font-size: 48px;
+  text-align: right;
+  line-height: 58px;
+}
+
+.tania__header--box h3 {
+  font-family: "Sacramento";
+  font-size: 40px;
+  text-align: right;
+  margin: 18px 0 32px 0;
+}
+
+.tania__header--box a,
+.tania__header--box a:hover,
+.tania__header--box a:active,
+.tania__header--box a:focus,
+.tania__header--box a:visited {
+  color: #f9b45c;
+  font-family: "titillium";
+  font-weight: 700;
+  font-size: 19px;
+  background-color: #fff;
+  height: 48px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  display: inline-block;
+  padding: 10px 32px;
+  float: right;
+  text-decoration: none;
+}
+
+.tania__services--container {
+  width: 888px;
+  max-width: 100%;
+  margin: 104px auto 0;
+}
+
+.tania__services--wrapper {
+  text-align: center;
+}
+
+.tania__service--1,
+.tania__service--2 {
+  width: 97px;
+}
+
+.tania__service--title {
+  font-size: 32px;
+  font-family: "Amaranth";
+  color: #f9b45c;
+  margin-top: 24px;
+}
+
+.tania__services--wrapper p {
+  width: 344px;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.tania__services--wrapper a,
+.tania__services--wrapper a:hover,
+.tania__services--wrapper a:active,
+.tania__services--wrapper a:focus,
+.tania__services--wrapper a:visited {
+  border: 2px solid #f9b45c;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  height: 48px;
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: none;
+  color: #f9b45c;
+  padding: 9px 32px;
+  margin-top: 24px;
+}
+
+.tania__hp--occupancyWrapper {
+  margin-top: 64px;
+  background-color: #f4f4f4;
+  padding: 40px 16px;
+  position: relative;
+}
+
+.tania__hp--occupancy h2 {
+  color: #728584;
+  font-family: "Amaranth";
+  font-size: 60px;
+  text-align: center;
+  font-weight: bold;
+  margin: 0 0 48px;
+}
+
+.transition-fade {
+  transition: 0.4s;
+  opacity: 1;
+}
+
+html.is-animating .transition-fade {
+  opacity: 0;
+}
+
+/* #dd__prod-n-serv-carousel .owl-stage > div svg path {
+  fill: #65908F;
+} */
+
+#dd__prod-n-serv-carousel svg path {
+  transition: all 0.2s ease;
+  fill: #65908f;
+}
+
+#dd__prod-n-serv-carousel .center svg path {
+  transition: all 0.2s ease;
+  fill: #f9b45c;
+}
+
+#dd__prod-n-serv-carousel .owl-item {
+  text-align: center;
+  font-size: 16px;
+  background-color: #fff;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  height: 233px;
+}
+
+#dd__prod-n-serv-carousel .owl-item.center {
+  transition: all 0.3s ease;
+  height: 274px;
+}
+
+.tania__hp--ocupation {
+  width: 753px;
+  margin: 0 auto;
+  right: 180px;
+  position: relative;
+  max-width: 100%;
+}
+
+#dd__prod-n-serv-carousel .owl-item h4 {
+  transition: all 0.3s ease;
+  color: #707070;
+  font-size: 16px;
+  padding-top: 32px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+#dd__prod-n-serv-carousel .owl-item.center h4 {
+  transition: all 0.3s ease;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+#dd__prod-n-serv-carousel .owl-item .item-innerWrapper {
+  padding: 32px 24px;
+}
+
+#dd__prod-n-serv-carousel .owl-item svg {
+  transition: all 0.3s ease;
+  transform: scale(1);
+}
+
+#dd__prod-n-serv-carousel .owl-item.center svg {
+  transition: all 0.3s ease;
+  transform: scale(1.2);
+}
+
+.tania__btn,
+.tania__btn:hover,
+.tania__btn:active,
+.tania__btn:focus,
+.tania__btn:visited {
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  background-color: #f9b45c;
+  color: #fff;
+  height: 48px;
+  display: inline-block;
+  padding: 12px 40px 0;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 16px;
+}
+
+.tania__hp--social,
+.tania__hp--social:hover,
+.tania__hp--social:visited,
+.tania__hp--social:focus,
+.tania__hp--social:active {
+  font-size: 27px;
+  color: #f9b45c;
+  margin: 8px 8px 0;
+  display: inline-block;
+  position: relative;
+  top: 4px;
+  text-decoration: none;
+  border: solid 2px #f9b45c;
+  -webkit-border-radius: 100px;
+  -moz-border-radius: 100px;
+  border-radius: 100px;
+  width: 48px;
+  height: 48px;
+  padding: 2px 10px;
+}
+
+#dd__prod-n-serv-carousel {
+  height: 298px;
+}
+
+.tania__hp--follow {
+  font-family: "sacramento";
+  font-size: 35px;
+  display: inline-block;
+  margin-left: 16px;
+  color: #707070;
+}
+
+.tania__hp--occupancyContants {
+  margin: 66px auto 0;
+  width: 416px;
+  max-width: 100%;
+}
+
+.tania__hp--social .fa-facebook-f {
+  margin-left: 2px;
+}
+
+.tania__hp--photo-1 {
+  width: 360px;
+  max-width: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  -webkit-border-bottom-left-radius: 16px;
+  -moz-border-radius-bottomleft: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.tania__hp--photo-2 {
+  width: 360px;
+  max-width: 100%;
+  position: absolute;
+  top: 295px;
+  right: 0;
+  -webkit-border-top-left-radius: 16px;
+  -moz-border-radius-topleft: 16px;
+  border-top-left-radius: 16px;
+}
+
+.owl-nav {
+  font-size: 52px;
+  color: #f9b45c;
+  width: 103px;
+  margin: 0 auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 276px;
+}
+
+#dd__prod-n-serv-carousel button.owl-prev {
+  margin-right: 1px;
+  display: inline-block;
+  width: 48px;
+}
+
+#dd__prod-n-serv-carousel button.owl-next {
+  margin-left: 1px;
+  display: inline-block;
+  width: 48px;
+}
+
+.tania__hp--contactsContainer h2 {
+  font-family: "amaranth";
+  text-align: center;
+  font-size: 60px;
+  margin: 64px 0 16px;
+  font-weight: bold;
+}
+
+.tania__hp--contactsContainer h3 {
+  text-align: center;
+  font-size: 22px;
+  color: #707070;
+  width: 640px;
+  max-width: 100%;
+  margin: 0 auto;
+  line-height: 1.4;
+}
+
+.tania__hp--contactsCenter a.tania__hp--contactsBtn,
+.tania__hp--contactsCenter a.tania__hp--contactsBtn:hover,
+.tania__hp--contactsCenter a.tania__hp--contactsBtn:active,
+.tania__hp--contactsCenter a.tania__hp--contactsBtn:focus,
+.tania__hp--contactsCenter a.tania__hp--contactsBtn:visited {
+  background-color: #fff;
+  color: #f9b45c;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  font-size: 19px;
+  font-family: "titillium";
+  font-weight: 700;
+  display: block;
+  height: 48px;
+  padding: 9px 32px 0;
+  margin: 0 auto;
+  text-align: center;
+  width: 157px;
+}
+
+.tania__hp--contactsCenter a,
+.tania__hp--contactsCenter a:hover,
+.tania__hp--contactsCenter a:active,
+.tania__hp--contactsCenter a:focus,
+.tania__hp--contactsCenter a:visited {
+  text-decoration: none;
+}
+
+.tania__hp--contactsCenter a,
+.tania__hp--contactsCenter a:hover,
+.tania__hp--contactsCenter a:focus,
+.tania__hp--contactsCenter a:active,
+.tania__hp--contactsCenter a:visited {
+  color: #fff;
+  font-size: 24px;
+  font-family: "titillium";
+  font-weight: 600;
+  display: block;
+}
+
+.tania__hp--contactEmail {
+  font-size: 24px;
+  font-family: "titillium";
+  font-weight: 700;
+  display: block;
+}
+
+.tania__hp--contactPhone svg {
+  font-size: 32px;
+}
+
+.tania__hp--contactEmail svg {
+  font-size: 32px;
+}
+
+.tania__hp--contactsCenter span {
+  color: #fff;
+  font-weight: 600;
+  font-size: 24px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.tania__hp--contactsPlaces {
+  list-style: none;
+  color: #fff;
+  padding-left: 0;
+  margin: 8px 0 24px;
+  font-size: 18px;
+}
+
+.tania__hp--contactsPlaces a,
+.tania__hp--contactsPlaces a:hover,
+.tania__hp--contactsPlaces a:focus,
+.tania__hp--contactsPlaces a:active,
+.tania__hp--contactsPlaces a:visited {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+a.tania__hp--locationSGM,
+a.tania__hp--locationSGM:hover,
+a.tania__hp--locationSGM:active,
+a.tania__hp--locationSGM:focus,
+a.tania__hp--locationSGM:visited {
+  display: inline-block;
+  text-decoration: underline;
+}
+
+.tania__hp--contactsCenter svg.svg-inline--fa.fa-phone.fa-w-16,
+.tania__hp--contactsCenter .svg-inline--fa.fa-envelope {
+  font-size: 29px;
+  margin-right: 16px;
+}
+
+.tania__hp--contactPhone {
+  margin-bottom: 8px;
+}
+
+.tania__hp--map-1,
+.tania__hp--map-2 {
+  padding: 0;
+}
+
+.tania__hp--contactWrapper {
+  margin-top: 40px;
+}
+
+.tania__hp--contactsCenter {
+  padding: 0;
+}
+
+.tania__hp--contactInnerWrapper {
+  background-color: #f9b45c;
+  padding: 48px 64px;
+}
+
+.tania__hp--homeContainer {
+  background-image: url("../img/gomitolo-bg-2@2x.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 0 16px;
+}
+
+.tania__hp--homeContainer {
+  margin-top: 64px;
+}
+
+.tania__hp--homeBox {
+  background-color: rgba(249, 180, 92, 0.8);
+  color: #fff;
+  padding: 40px 48px;
+  background-image: url("../img/house-bg@2x.png");
+  background-repeat: no-repeat;
+  background-size: 269px;
+  background-position: -122px 110px;
+  position: relative;
+  bottom: -60px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  border-radius: 8px;
+  width: 496px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.tania__hp--homeBox h3 {
+  font-family: "amaranth";
+  font-size: 48px;
+  font-weight: bold;
+  text-align: right;
+  line-height: 58px;
+}
+
+.tania__hp--homeBox h2 {
+  text-align: right;
+  font-size: 40px;
+  font-family: "sacramento";
+  margin-top: 24px;
+}
+
+.tania__hp--contactsBtn-2,
+.tania__hp--contactsBtn-2:hover,
+.tania__hp--contactsBtn-2:active,
+.tania__hp--contactsBtn-2:focus,
+.tania__hp--contactsBtn-2:visited {
+  background-color: #fff;
+  color: #f9b45c;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  font-size: 19px;
+  font-family: "titillium";
+  font-weight: 700;
+  display: block;
+  height: 48px;
+  padding: 9px 32px 0;
+  margin-top: 24px;
+  text-align: center;
+  width: 281px;
+  float: right;
+  text-decoration: none;
+}
+
+.tania__foter--topWrapper {
+  background-color: #3f4040;
+  padding: 72px 40px;
+  margin-top: 96px;
+  background-image: url("../img/gomitolo-icon-grey@2x.png");
+  background-size: 416px;
+  background-repeat: no-repeat;
+  background-position: right -55px bottom -80px;
+}
+
+.tania__footer--logo {
+  width: 280px;
+  max-width: 100%;
+}
+
+#primary-menu-2 {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  font-size: 14px;
+  color: #fff;
+  line-height: 28px;
+}
+
+#primary-menu-2 a,
+#primary-menu-2 a:hover,
+#primary-menu-2 a:active,
+#primary-menu-2 a:focus,
+#primary-menu-2 a:visited {
+  color: #fff;
+  font-size: 14px;
+  line-height: 28px;
+  text-decoration: none;
+}
+
+.tania__footer--contacts a,
+.tania__footer--contacts a:hover,
+.tania__footer--contacts a:active,
+.tania__footer--contacts a:focus,
+.tania__footer--contacts a:visited {
+  font-size: 14px;
+  color: #fff;
+  display: block;
+  line-height: 28px;
+}
+
+.tania__footer--socials a,
+.tania__footer--socials a:hover,
+.tania__footer--socials a:active,
+.tania__footer--socials a:focus,
+.tania__footer--socials a:visited {
+  color: #f9b45c;
+  font-size: 27px;
+  display: inline-block;
+  margin-right: 16px;
+}
+
+.tania__footer--bottomWrapper {
+  background-color: #303031;
+  padding: 32px 72px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.tania__footer--bottomWrapper a,
+.tania__footer--bottomWrapper a:hover,
+.tania__footer--bottomWrapper a:active,
+.tania__footer--bottomWrapper a:focus,
+.tania__footer--bottomWrapper a:visited {
+  text-decoration: underline;
+  color: #ccc;
+}
+
+.tania__hp--contactsContainer {
+  margin: 0 15px;
+}
+
+#site-navigation button.menu-toggle {
+  background-image: url("../img/bars-solid.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 24px;
+  background-color: transparent;
+  border: none;
+  width: 48px;
+  height: 48px;
+}
+
+#site-navigation.toggled button.menu-toggle {
+  background-image: url("../img/times-solid.svg");
+  position: absolute;
+  top: 59px;
+  right: 15px;
+  z-index: 31;
+}
+
+#footer-navigation button {
+  display: none;
+}
+
+.tania__hp--socialFollowWrapper {
+  display: inline-block;
+}
+
+.tania__std--headerImg {
+  background-image: url("../img/illustrazione-bambini-dark.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 344px;
+}
+
+.tania__std--headerImg h2 {
+  color: #fff;
+  font-family: "amaranth";
+  text-align: center;
+  padding-top: 127px;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.tania__contact--mapContainer div {
+  padding: 0;
+}
+
+.tania__contact--mapContainer > div > div:first-child {
+  border-right: solid 2px #fff;
+}
+
+.tania__contact--mapContainer > div > div:last-child {
+  border-left: solid 2px #fff;
+}
+
+.tania__contact--mapContainer {
+  margin: 0 15px;
+}
+
+.tania__contact--formContainer h3 {
+  color: #728584;
+  font-family: "amaranth";
+  font-weight: bold;
+  text-align: center;
+  font-size: 48px;
+  margin-top: 40px;
+}
+
+.tania__contact--formContainer h4 {
+  color: #728584;
+  font-size: 18px;
+  text-align: center;
+  width: 670px;
+  margin: 16px auto 32px;
+  max-width: 100%;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.tania__contact--contactsWrapper a {
+  color: #f9b45c;
+  font-family: "amaranth";
+  display: block;
+  font-size: 27px;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.tania__contact--contactsWrapper a svg {
+  margin-right: 8px;
+}
+
+.tania__contact--contactsWrapper {
+  text-align: center;
+}
+
+.tania__contact--formContainer input,
+.tania__contact--formContainer textarea {
+  background-color: #f6f6f6;
+  border: none;
+  color: #65908f;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+  width: 400px;
+  max-width: 100%;
+}
+
+.tania__contact--formContainer input {
+  height: 48px;
+  padding: 0 16px;
+}
+
+.tania__contact--formContainer textarea {
+  padding: 16px;
+}
+
+.tania__contact--formContainer form {
+  width: 400px;
+  margin: 40px auto 0;
+  max-width: 100%;
+}
+
+.tania__contact--formContainer p {
+  margin-bottom: 8px;
+}
+
+.wpcf7-list-item input {
+  width: 16px;
+  margin-right: 16px;
+}
+
+span.wpcf7-list-item {
+  margin-left: 0;
+}
+
+.wpcf7-form-control.wpcf7-acceptance {
+  float: left;
+}
+
+.wpcf7-list-item input {
+  width: 16px;
+  margin-right: 16px;
+  height: 25px;
+  margin-bottom: 42px;
+}
+
+.wpcf7-form-control.wpcf7-submit {
+  background-color: #f9b45c;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  border-radius: 8px;
+  width: 164px;
+  padding: 0 32px;
+}
+
+.tania__contact--submitWrapper {
+  width: 164px;
+  margin: 24px auto 0;
+}
+
+label.tania__form--Privacy {
+  margin-top: 16px;
+}
+
+.tania__form--Privacy a,
+.tania__form--Privacy a:hover,
+.tania__form--Privacy a:active,
+.tania__form--Privacy a:focus,
+.tania__form--Privacy a:visited {
+  color: #65908f;
+  text-decoration: underline;
+}
+
+.tania__contact--formContainer label {
+  max-width: 100%;
+}
+
+.tania__contact--formContainer {
+  padding: 0 16px;
+}
+
+.tania__tariffe--title {
+  text-align: center;
+  margin: 48px auto 40px;
+  font-size: 32px;
+  color: #f9b45c;
+  font-weight: 600;
+}
+
+.tania__rates--container {
+  margin: 0 auto;
+  width: 1024px;
+  max-width: 100%;
+  padding: 0 16px;
+}
+
+.tania__rates--tableHeader th {
+  font-size: 18px;
+}
+
+.tania__rates--container th {
+  min-width: 200px;
+}
+
+.tania__rates--tile_2 {
+  text-align: center;
+  font-size: 32px;
+  color: #728584;
+  font-weight: 600;
+  margin: 32px 0;
+}
+
+.tania__rates--button,
+.tania__rates--button:hover,
+.tania__rates--button:active,
+.tania__rates--button:focus,
+.tania__rates--button:visited {
+  background-color: #f9b45c;
+  height: 48px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  padding: 11px 32px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 auto;
+  display: block;
+  width: 147px;
+  text-decoration: none;
+}
+
+.tania__blogArchive--container {
+  width: 640px;
+  max-width: 100%;
+  padding: 0 16px;
+  margin: 56px auto;
+}
+
+.tania__blogArchive--container h2 a,
+.tania__blogArchive--container h2 a:hover,
+.tania__blogArchive--container h2 a:active,
+.tania__blogArchive--container h2 a:focus,
+.tania__blogArchive--container h2 a:visited {
+  color: #f9b45c;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.tania__blogArchive--container p {
+  color: #728584;
+  line-height: 1.5;
+  font-size: 17px;
+}
+
+.tania__mainContainer {
+  color: #728584;
+  padding: 0 16px;
+  margin: 40px auto;
+  width: 640px;
+  max-width: 100%;
+  font-size: 17px;
+}
+
+.tania__mainContainer h2 {
+  color: #f9b45c;
+  font-weight: 600;
+  margin-bottom: 16px;
+  margin-top: 24px;
+}
+
+.tania__mainContainer h3 {
+  margin: 8px auto;
+}
+
+.tania__mainContainer a {
+  color: #f9b45c;
+  text-decoration: underline;
+  font-size: 17px;
+}
+
+.tania__cv--linkWrapper a,
+.tania__cv--linkWrapper a:hover,
+.tania__cv--linkWrapper a:active,
+.tania__cv--linkWrapper a:focus,
+.tania__cv--linkWrapper a:visited {
+  background-color: #f9b45c;
+  color: #fff;
+  display: inline-block;
+  height: 48px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 10px 40px;
+  margin: 16px 8px;
+  text-decoration: none;
+}
+
+.tania__cv--linkWrapper a span {
+  margin-left: 8px;
+  font-size: 19px;
+}
+
+.tania__cv--linkWrapper {
+  margin: 16px auto;
+  width: 489px;
+  max-width: 100%;
+}
+
+.notFound--main svg {
+  font-size: 120px;
+  margin: 32px 0;
+}
+
+.dd__post--container {
+  width: 640px;
+  max-width: 100%;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.dd__post--container .entry-title {
+  margin-bottom: 24px;
+}
+
+#dd__privacyAndCookie--container{
+  width: 640px;
+  max-width: 100%;
+  padding: 0 16px;
+  margin: 40px auto;
+}
+
+#cn-accept-cookie {
+  color: #F9B45C;
+  background-color: #fff;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+}
+
+#cn-more-info {
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.tania__main--title {
+  position: absolute;
+  z-index: -1;
+  font-size: 14px;
+}
+
+/* ###################################################################################################################
+#####################################################################################################################
+#########################################    M E D I A  Q U E R I E S   ############################################
+####################################################################################################################
+#################################################################################################################### */
+
+@media only screen and (max-width: 1543px) {
+  .tania__hp--contactInnerWrapper {
+    padding: 48px 64px 21px;
+  }
+}
+
+@media only screen and (max-width: 1330px) {
+  .tania__hp--contactInnerWrapper {
+    padding: 40px 40px 29px;
+  }
+}
+
+@media only screen and (max-width: 1180px) {
+  .tania__hp--contactsCenter a,
+  .tania__hp--contactsCenter a:hover,
+  .tania__hp--contactsCenter a:focus,
+  .tania__hp--contactsCenter a:active,
+  .tania__hp--contactsCenter a:visited {
+    font-size: 20px;
+  }
+  .tania__hp--contactInnerWrapper {
+    height: 393px;
+  }
+  .tania__hp--contactsCenter svg.svg-inline--fa.fa-phone.fa-w-16,
+  .tania__hp--contactsCenter .svg-inline--fa.fa-envelope {
+    font-size: 24px;
+    margin-right: 8px;
+  }
+  .tania__hp--contactsCenter span {
+    margin-top: 20px;
+  }
+  .tania__hp--contactsPlaces {
+    font-size: 17px;
+  }
+
+  /* menu mobile breakpoint start */
+  .menu-toggle {
+    cursor: pointer;
+    display: inline-block;
+    font: bold 16px/1.3 "Source Sans Pro", Helvetica, sans-serif;
+    margin: 0;
+    padding: 12px 0 12px 20px;
+  }
+
+  .toggled-on .menu-toggle:after {
+    content: "\f500";
+    vertical-align: 2px;
+  }
+
+  .toggled-on .nav-menu,
+  .toggled-on .nav-menu > ul {
+    display: block;
+    margin-left: 0;
+    padding: 0;
+    width: 100%;
+  }
+
+  .toggled-on li,
+  .toggled-on .children {
+    display: block;
+  }
+
+  .toggled-on .nav-menu li > ul {
+    background-color: transparent;
+    display: block;
+    float: none;
+    margin-left: 20px;
+    position: relative;
+    left: auto;
+    top: auto;
+  }
+
+  .toggled-on .nav-menu li > ul a {
+    color: #141412;
+    width: auto;
+  }
+
+  .toggled-on .nav-menu li:hover > a,
+  .toggled-on .nav-menu .children a {
+    background-color: transparent;
+    color: #141412;
+  }
+
+  .toggled-on .nav-menu li a:hover,
+  .toggled-on .nav-menu ul a:hover {
+    background-color: #db572f;
+    color: #fff;
+  }
+
+  ul.nav-menu,
+  div.nav-menu > ul {
+    display: none;
+  }
+
+  #site-navigation {
+    margin-top: 28px;
+  }
+
+  #site-navigation.toggled {
+    position: absolute;
+    top: 0;
+    background-color: #3f4040;
+    margin: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    z-index: 30;
+  }
+
+  #primary-menu a,
+  #primary-menu a:hover,
+  #primary-menu a:visited,
+  #primary-menu a:focus,
+  #primary-menu a:active {
+    color: #fff;
+    margin-left: 48px;
+    font-size: 20px;
+    line-height: 2;
+  }
+
+  li#menu-item-46 a,
+  li#menu-item-46 a:hover,
+  li#menu-item-46 a:visited,
+  li#menu-item-46 a:focus,
+  li#menu-item-46 a:active {
+    background-color: transparent;
+    padding: 0;
+    top: 0;
+    color: #fff;
+  }
+  .main-navigation.toggled ul {
+    top: 32px;
+    position: relative;
+  }
+  /* menu mobile breakpoint end */
+}
+
+@media only screen and (max-width: 1174px) {
+  .tania__hp--photo-1 {
+    position: relative;
+    float: left;
+    -webkit-border-top-left-radius: 16px;
+    -webkit-border-bottom-left-radius: 16px;
+    -moz-border-radius-topleft: 16px;
+    -moz-border-radius-bottomleft: 16px;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    margin-right: 4px;
+  }
+  .tania__hp--photo-2 {
+    position: relative;
+    top: unset;
+    -webkit-border-radius: 0px;
+    -webkit-border-top-right-radius: 16px;
+    -webkit-border-bottom-right-radius: 16px;
+    -moz-border-radius: 0px;
+    -moz-border-radius-topright: 16px;
+    -moz-border-radius-bottomright: 16px;
+    border-radius: 0px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    margin-left: 4px;
+  }
+  .tania__hp--ocupation {
+    right: unset;
+  }
+  .tania__hp--photoWrapper {
+    width: 728px;
+    margin: 40px auto 0;
+    max-width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1008px) {
+  .tania__hp--contactsCenter a,
+  .tania__hp--contactsCenter a:hover,
+  .tania__hp--contactsCenter a:focus,
+  .tania__hp--contactsCenter a:active,
+  .tania__hp--contactsCenter a:visited {
+    font-size: 16px;
+  }
+
+  .tania__hp--contactsCenter svg.svg-inline--fa.fa-phone.fa-w-16,
+  .tania__hp--contactsCenter .svg-inline--fa.fa-envelope {
+    font-size: 18px;
+  }
+
+  .tania__hp--contactInnerWrapper {
+    padding: 24px 24px 29px;
+  }
+
+  .tania__hp--contactsCenter span {
+    font-size: 15px;
+  }
+
+  .tania__hp--contactsPlaces {
+    font-size: 15px;
+  }
+
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:hover,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:active,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:focus,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:visited {
+    margin: 96px auto 0;
+  }
+}
+
+@media only screen and (max-width: 776px) {
+  .tania__service--title {
+    font-size: 31px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .tania__services--container > .tania__services--wrapper:last-child {
+    margin-top: 56px;
+  }
+  .tania__hp--contactsCenter {
+    top: -6px;
+  }
+  .tania__hp--contactInnerWrapper {
+    text-align: center;
+  }
+  .tania__hp--map-2 {
+    top: -6px;
+  }
+  .tania__hp--contactInnerWrapper {
+    height: auto;
+  }
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:hover,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:active,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:focus,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:visited {
+    margin: 32px auto 0;
+  }
+  .tania__footer--logo {
+    margin-bottom: 32px;
+  }
+
+  #primary-menu-2 {
+    margin-bottom: 24px;
+  }
+  .tania__footer--contacts {
+    margin-bottom: 24px;
+  }
+  .tania__foter--topWrapper {
+    padding: 48px 40px 40px;
+  }
+  .tania__std--headerImg {
+    height: 244px;
+  }
+  .tania__std--headerImg h2 {
+    padding-top: 88px;
+    font-size: 54px;
+  }
+
+  .tania__contact--formContainer h3 {
+    font-size: 42px;
+    margin-top: 32px;
+  }
+  .tania__contact--formContainer h4 {
+    font-size: 17px;
+  }
+
+  .tania__contact--contactsWrapper a {
+    font-size: 25px;
+    margin-bottom: 4px;
+  }
+
+  .tania__footer--bottomWrapper {
+    padding: 32px 40px;
+  }
+}
+
+@media only screen and (max-width: 759px) {
+  img.tania__hp--photo-1,
+  img.tania__hp--photo-2 {
+    width: calc(50vw - 20px);
+  }
+}
+
+@media only screen and (max-width: 640px) {
+  .tania__header--box h2 {
+    font-size: 41px;
+    line-height: 1.3;
+  }
+  .tania__header--box h3 {
+    font-size: 34px;
+    margin: 16px 0 24px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .tania__cv--linkWrapper {
+    width: 260px;
+    text-align: center;
+  }
+
+  .tania__cv--linkWrapper a,
+  .tania__cv--linkWrapper a:hover,
+  .tania__cv--linkWrapper a:active,
+  .tania__cv--linkWrapper a:focus,
+  .tania__cv--linkWrapper a:visited {
+    margin: 8px auto;
+    width: 229px;
+    display: block;
+  }
+}
+
+@media only screen and (max-width: 460px) {
+  .tania__header--box h2 {
+    font-size: 36px;
+    line-height: 1.4;
+  }
+
+  .tania__header--box {
+    padding: 16px 24px;
+    position: absolute;
+    bottom: 0;
+  }
+  .tania__header--box h3 {
+    font-size: 29px;
+    margin: 8px 0 24px 0;
+  }
+  #masthead {
+    position: relative;
+  }
+  .tania__header--box a,
+  .tania__header--box a:hover,
+  .tania__header--box a:active,
+  .tania__header--box a:focus,
+  .tania__header--box a:visited {
+    font-size: 17px;
+  }
+
+  .tania__services--container {
+    margin: 32px auto 0;
+  }
+
+  .tania__service--1,
+  .tania__service--2 {
+    width: 80px;
+  }
+  .tania__service--title {
+    font-size: 28px;
+    margin-top: 16px;
+  }
+
+  .tania__services--container > .tania__services--wrapper:last-child {
+    margin-top: 40px;
+  }
+  .tania__hp--occupancy h2 {
+    font-size: 40px;
+    margin: 0 0 24px;
+  }
+  #dd__prod-n-serv-carousel .owl-item.center svg {
+    width: 56px;
+  }
+  #dd__prod-n-serv-carousel .owl-item.center h4 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+  #dd__prod-n-serv-carousel .owl-item .item-innerWrapper {
+    padding: 24px 16px;
+  }
+  #dd__prod-n-serv-carousel .owl-item.center {
+    height: 250px;
+  }
+  #dd__prod-n-serv-carousel .owl-item {
+    height: 209px;
+  }
+  .tania__hp--contactsContainer h2 {
+    font-size: 40px;
+    margin: 32px 0 8px;
+  }
+  .tania__hp--contactsContainer h3 {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+  .tania__hp--contactWrapper {
+    margin-top: 32px;
+  }
+  .tania__hp--homeBox h3 {
+    font-size: 36px;
+    margin-bottom: 0;
+    line-height: 1.3;
+  }
+
+  .tania__hp--homeBox h2 {
+    text-align: right;
+    font-size: 29px;
+    font-family: "sacramento";
+    margin-top: 8px;
+  }
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:hover,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:active,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:focus,
+  .tania__hp--contactsCenter a.tania__hp--contactsBtn:visited {
+    font-size: 17px;
+    padding: 11px 32px 0;
+  }
+
+  .tania__hp--contactsBtn-2,
+  .tania__hp--contactsBtn-2:hover,
+  .tania__hp--contactsBtn-2:active,
+  .tania__hp--contactsBtn-2:focus,
+  .tania__hp--contactsBtn-2:visited {
+    font-size: 17px;
+    padding: 11px 32px 0;
+  }
+
+  .tania__btn,
+  .tania__btn:hover,
+  .tania__btn:active,
+  .tania__btn:focus,
+  .tania__btn:visited {
+    display: block;
+    text-align: center;
+    width: 147px;
+    margin: 0 auto;
+  }
+
+  .tania__hp--socialFollowWrapper {
+    display: block;
+    width: 254px;
+    max-width: 100%;
+    margin: 24px auto 0;
+  }
+
+  .tania-headerTelephone span,
+  .tania-headerEmail span {
+    display: none;
+  }
+
+  .tania-headerTelephone {
+    margin-right: 16px;
+  }
+
+  .tania__header--logo {
+    width: 200px;
+    margin-top: 18px;
+  }
+
+  .tania__headerBottom--container {
+    height: 76px;
+  }
+
+  #site-navigation {
+    margin-top: 12px;
+  }
+
+  #site-navigation.toggled button.menu-toggle {
+    top: 41px;
+    right: 17px;
+  }
+
+  .tania__hp--occupancyWrapper {
+    margin-top: 40px;
+  }
+
+  .tania__std--headerImg h2 {
+    font-size: 49px;
+  }
+  .wpcf7-list-item input {
+    margin-bottom: 49px;
+  }
+
+  .tania__contact--contactsWrapper a {
+    font-size: 19px;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .tania__std--headerImg h2 {
+    font-size: 32px;
+  }
+}
+
+@media only screen and (max-width: 310px) {
+  .tania__header--box {
+    padding: 16px;
+  }
+
+  .tania__header--box a,
+  .tania__header--box a:hover,
+  .tania__header--box a:active,
+  .tania__header--box a:focus,
+  .tania__header--box a:visited {
+    font-size: 16px;
+  }
+
+  .tania__hp--follow {
+    font-size: 30px;
+    position: relative;
+    top: 2px;
+  }
+
+  .wpcf7-list-item input {
+    margin-bottom: 73px;
+  }
+}
